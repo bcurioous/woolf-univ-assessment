@@ -1,14 +1,17 @@
 {
   "extends": "../../tsconfig.json",
   "compilerOptions": {
-    "composite": true,
     "target": "esnext",
     "module": "nodenext",
     "moduleResolution": "nodenext",
     "esModuleInterop": true,
     "skipLibCheck": true,
     "outDir": "dist",
-    "rootDir": "src"
+    "rootDir": "src",
+    "declaration": true, // ✅ generate .d.ts files
+    "declarationMap": true, // optional: link back to source
+    "emitDeclarationOnly": false, // ensure .js is also emitted
+    "composite": true // 🚫 no incremental cache if you don’t want it
   },
   "include": [
     "src"

@@ -3,7 +3,10 @@
     "compilerOptions": {
         "outDir": "dist",
         "rootDir": "src",
-        "composite": true
+        "declaration": true, // ✅ generate .d.ts files
+        "declarationMap": true, // optional: link back to source
+        "emitDeclarationOnly": false, // ensure .js is also emitted
+        "composite": false // 🚫 no incremental cache if you don’t want it
     },
     "include": [
         "src"

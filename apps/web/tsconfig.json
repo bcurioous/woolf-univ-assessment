@@ -7,10 +7,16 @@
     },
     {
       "path": "./tsconfig.node.json"
+    },
+    // add these 👇
+    {
+      "path": "../server"
+    },
+    {
+      "path": "../../packages/shared"
     }
   ],
   "compilerOptions": {
-    "composite": true,
     "baseUrl": ".",
     "paths": {
       "@/*": [

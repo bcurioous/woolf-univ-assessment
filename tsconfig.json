@@ -1,16 +1,30 @@
 {
   "files": [],
   "references": [
-    { "path": "./apps/web" },
-    { "path": "./apps/server" },
-    { "path": "./packages/shared" }
+    {
+      "path": "./apps/web"
+    },
+    {
+      "path": "./apps/server"
+    },
+    {
+      "path": "./packages/shared"
+    }
   ],
   "compilerOptions": {
-    "composite": true,
     "skipLibCheck": true,
     "baseUrl": ".",
     "paths": {
-      "@woolf/shared/*": ["packages/shared/src/*"]
+      "@/*": [
+        "./src/*"
+      ],
+      // add these 👇
+      "@woolf/server/*": [
+        "apps/server/src/*"
+      ],
+      "@woolf/shared/*": [
+        "packages/shared/src/*"
+      ]
     }
   }
 }
